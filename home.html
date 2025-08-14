@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Data Fetch</title>
+    <script src="script.js"></script>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #051a3a;
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+        }
+        h1 {
+            color: #faf8f8;
+        }
+        #user-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        .user-card {
+            background: white;
+            border-radius: 10px;
+            padding: 15px;
+            width: 260px;
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: transform 0.2s ease-in-out;
+        }
+        .user-card:hover {
+            transform: translateY(-5px);
+        }
+        .avatar {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            margin-bottom: 10px;
+        }
+        p {
+            margin: 5px 0;
+            font-size: 14px;
+            color: #555;
+        }
+        .error {
+            color: red;
+            font-weight: bold;
+            margin-top: 15px;
+        }
+        button {
+            margin-top: 20px;
+            padding: 10px 20px;
+            background: #0c4e19;
+            color: white;
+            border: none;
+            border-radius: 5px;
+    cursor: pointer;
+    
+
+        }
+        button:hover {
+            background: #921712;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>User Data</h1>
+    
+    <div id="user-container"></div>
+    <div id="error-message" class="error"></div>
+    <button onclick="fetchUsers()">Reload Data</button>
+
+    <!-- Link external JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
